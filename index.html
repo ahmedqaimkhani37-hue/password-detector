@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let prmpt = prompt('Enter a password');
+       let uppercae = ['A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y','Z']
+       let spacial_chars = ['!','@','#','$','%','^','&','*','(',')','-','_','=','+',',','.','/',';',']','[','}','{']
+        let strength = prmpt.split('')
+        let has_uppercae = strength.some(char => uppercae.includes(char))
+        let has_spacial_char = strength.some(char => spacial_chars.includes(char))
+        let has_length = strength.length >= 8;
+        if (has_length && has_spacial_char && has_uppercae) {
+            document.write('your password is storng');
+            console.log('your password is strong');
+            
+            
+        } else {
+            document.write('your password is weak');
+            console.log('your password is weak');
+            
+            
+        }
+        // for (const element of strength) {
+        //      if (element.length >= 8 && element.some(uppercae) && element.some(spacial_chars)) {
+        //     document.write('your password is storng');
+        //     console.log('your password is strong');
+            
+            
+        // } else {
+        //     document.write('your password is weak');
+        //     console.log('your password is weak');
+            
+            
+        // }
+        // }
+    </script>
+</body>
+</html>
